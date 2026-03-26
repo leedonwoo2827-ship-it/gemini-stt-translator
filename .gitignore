@@ -1,0 +1,42 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Audio files
+*.m4a
+*.mp3
+*.wav
+*.mp4
+*.mpeg
+*.mpga
+*.webm
+*.flac
+*.aac
+*.ogg
+
+# Transcript files (생성된 파일들)
+*_transcript.txt
+*_ko.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
